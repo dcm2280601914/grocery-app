@@ -45,7 +45,7 @@ class _FavoriteScreenState extends State<FavoriteScreen> {
 
                return FutureBuilder<DocumentSnapshot>(
                 future: FirebaseFirestore.instance
-                    .collection("myAppCpollection")
+                    .collection("myAppCollection")
                     .doc(favorite)
                     .get(), 
                 builder: (context , snapshot){
@@ -131,7 +131,7 @@ class _FavoriteScreenState extends State<FavoriteScreen> {
                         child: GestureDetector(
                           onTap: (){
                             setState((){
-                              provider.toggleFavorite(favoriteItems);
+                              provider.toggleFavorite(favorite);
                             });
                           },
                           child: const Icon(

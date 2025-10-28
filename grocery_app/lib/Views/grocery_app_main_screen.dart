@@ -5,6 +5,7 @@ import "package:grocery_app/Views/cart_screen.dart";
 import "package:grocery_app/Views/favorite_screen.dart";
 import "package:iconsax/iconsax.dart";
 import "package:grocery_app/Views/grocery_home_page.dart";
+import "package:grocery_app/Views/profile_screen.dart";
 
 class GroceryAppMainScreen extends StatefulWidget{
   const GroceryAppMainScreen({super.key});
@@ -19,11 +20,7 @@ class _GroceryAppMainScreenState extends State<GroceryAppMainScreen>{
     const GroceryHomePage(),
     const FavoriteScreen(),
     const CartScreen(),
-    const Scaffold(
-      body: Center(
-        child: Text("Profile"),  
-      ),
-    ),
+    const ProfileScreen(), 
   ];
   @override
   Widget build(BuildContext Context){
